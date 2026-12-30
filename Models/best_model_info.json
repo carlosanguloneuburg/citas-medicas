@@ -1,0 +1,6 @@
+{
+    "path": "optimized_xgboost_model.joblib",
+    "cv_roc_auc": 0.7386673512611402,
+    "roc_auc": 0.7368208884704581,
+    "model_name": "XGBoost"
+}
