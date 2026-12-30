@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+.DS_Store
+Data/*.csv
+Predicciones_Guardadas/
+Models/optimized_random_forest_model.joblib
+build/
+dist/
